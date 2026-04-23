@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Effilios — Spécialiste énergie du bâti ancien et des monuments historiques. Approche hygrothermique globale des parois. Poitiers." />
+  <title>Bâti Ancien &amp; Patrimoine — Effilios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eblue':  { DEFAULT: '#0B3D6B', 50: '#E8F0F8', 100: '#C5D8EE', 500: '#0B3D6B', 600: '#092F55' },
+            'egreen': { DEFAULT: '#00A878', 50: '#E0F7F1', 500: '#00A878', 600: '#008F66' },
+            'eslate': { DEFAULT: '#1E293B' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          boxShadow: { 'card': '0 4px 24px rgba(11,61,107,0.10)' },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-eslate bg-white antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="../index.html" aria-label="Effilios — Accueil">
+        <img src="https://effilios.fr/sites/default/files/logo_2025.png" alt="Logo Effilios" class="h-10 w-auto" onerror="this.onerror=null; this.parentElement.innerHTML='<span class=\'font-bold text-xl text-eblue\'>effilios<span class=\'text-egreen\'>.</span></span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600">
+        <div class="relative group">
+          <button class="flex items-center gap-1 px-3 py-2 text-egreen font-semibold rounded-lg bg-egreen-50">
+            Services <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-1 w-72 bg-white rounded-xl shadow-card border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50 py-2">
+            <a href="evaluer-decider.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-eblue">Évaluer &amp; Décider</a>
+            <a href="realiser.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-eblue">Réaliser</a>
+            <a href="controler-suivre.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-eblue">Contrôler &amp; Suivre</a>
+            <a href="bati-ancien.html" class="block px-4 py-2.5 text-sm font-semibold text-egreen bg-egreen-50">Bâti Ancien</a>
+            <a href="qai.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-egreen">Qualité Air Intérieur</a>
+          </div>
+        </div>
+        <a href="../index.html#references" class="px-3 py-2 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Références</a>
+        <a href="../index.html#equipe" class="px-3 py-2 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Équipe</a>
+      </nav>
+      <a href="contact.html" class="px-4 py-2 bg-eblue text-white text-sm font-semibold rounded-xl hover:bg-eblue-600 transition-colors">Nous contacter</a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="bg-slate-50 border-b border-slate-100 py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Fil d'Ariane" class="text-sm text-slate-500 flex items-center gap-2">
+        <a href="../index.html" class="hover:text-eblue transition-colors">Accueil</a>
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <span class="text-egreen font-medium">Bâti Ancien &amp; Patrimoine</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-slate-700 to-slate-900 py-16 px-4 relative overflow-hidden">
+    <div class="absolute inset-0 bg-egreen/5 pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto relative">
+      <span class="inline-block px-3 py-1 bg-white/10 text-white/80 text-xs font-semibold rounded-full border border-white/20 mb-4">Spécialité transversale</span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4">Bâti Ancien &amp; Monuments Historiques</h1>
+      <p class="text-lg text-slate-300 max-w-2xl">Une ingénierie sur mesure qui respecte l'âme du patrimoine tout en améliorant concrètement sa performance énergétique et le confort de ses occupants.</p>
+    </div>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+    <!-- Intro différenciante -->
+    <div class="max-w-3xl mb-14">
+      <div class="bg-egreen-50 border-l-4 border-egreen rounded-r-xl p-6 mb-6">
+        <p class="text-slate-700 text-base font-medium leading-relaxed">
+          La rénovation énergétique du bâti ancien ne se traite pas comme celle d'un bâtiment contemporain. Effilios a développé une expertise spécifique intégrant le <strong>comportement hygroscopique global des parois</strong> — indispensable pour préserver la structure tout en améliorant les performances.
+        </p>
+      </div>
+      <p class="text-slate-600 text-base leading-relaxed">
+        En partenariat avec des experts reconnus en patrimoine bâti, nous proposons une approche interdisciplinaire qui réconcilie les exigences de conservation architecturale avec les impératifs de performance énergétique moderne.
+      </p>
+    </div>
+
+    <!-- Ce qui nous différencie -->
+    <div class="grid md:grid-cols-3 gap-6 mb-14">
+      <div class="bg-slate-50 rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mx-auto mb-4">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+        </div>
+        <h3 class="font-bold text-slate-800 mb-2">Analyse hygrothermique</h3>
+        <p class="text-sm text-slate-500">Simulation du comportement humidité/température des parois anciennes avec des outils spécialisés (WUFI, HAM). Évite les pathologies liées à une isolation mal conçue.</p>
+      </div>
+      <div class="bg-slate-50 rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mx-auto mb-4">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        </div>
+        <h3 class="font-bold text-slate-800 mb-2">Compatibilité patrimoniale</h3>
+        <p class="text-sm text-slate-500">Sélection de matériaux et de systèmes compatibles avec les contraintes ABF et Monuments Historiques. Respect des caractéristiques architecturales d'origine.</p>
+      </div>
+      <div class="bg-slate-50 rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mx-auto mb-4">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-slate-800 mb-2">Réseau d'experts patrimoine</h3>
+        <p class="text-sm text-slate-500">Collaboration avec des architectes du patrimoine, des historiens du bâti et des artisans spécialisés pour une approche réellement pluridisciplinaire.</p>
+      </div>
+    </div>
+
+    <!-- Prestations -->
+    <div class="grid md:grid-cols-2 gap-6 mb-16">
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card">
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Diagnostic patrimonial énergétique</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Audit intégrant les spécificités constructives du bâtiment ancien : matériaux d'origine, comportement hydrique des parois, ponts thermiques atypiques.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Analyse des matériaux et des techniques constructives</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Mesures d'humidité et thermographie infrarouge</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Scenarii de rénovation compatibles patrimoine</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card">
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Études hygrothermiques (WUFI)</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Simulation numérique du comportement en humidité et en température des parois avant et après travaux — pour valider les choix d'isolation sans risque de condensation ou de dégradation.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Modélisation avec le logiciel WUFI Pro</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Validation de la stratégie d'isolation</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Prévention des pathologies (moisissures, sels)</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card">
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Maîtrise d'œuvre patrimoine</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Conception et suivi des travaux sur des bâtiments classés ou inscrits, en coordination avec les architectes des bâtiments de France (ABF) et les architectes du patrimoine.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Lots CVC, ventilation, électricité discrets</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Coordination avec ABF et architecte du patrimoine</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Solutions réversibles et non intrusives</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card">
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Monuments Historiques</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Expertise spécifique pour les bâtiments classés ou inscrits au titre des Monuments Historiques, avec une connaissance fine des contraintes réglementaires et des subventions mobilisables.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Connaissance des procédures MH</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Montage des dossiers de subventions (DRAC, STAP)</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Interfaces avec les entreprises agréées</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- CTA -->
+    <div class="bg-slate-800 rounded-2xl p-8 lg:p-12 text-center">
+      <h3 class="text-2xl font-extrabold text-white mb-3">Votre patrimoine mérite une ingénierie à sa hauteur</h3>
+      <p class="text-slate-300 mb-6 max-w-xl mx-auto">Nos ingénieurs comprennent les spécificités du bâti ancien et vous proposent des solutions qui allient performance et préservation.</p>
+      <a href="contact.html" class="inline-flex items-center gap-2 px-7 py-3.5 bg-egreen text-white font-bold rounded-xl hover:bg-egreen-600 transition-colors">
+        Prendre contact
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="bg-eslate text-slate-400 text-sm py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <span>© 2025 Effilios — SIREN 501596555 — 38 passage du Belvédère, 86000 Poitiers</span>
+      <div class="flex gap-4">
+        <a href="mentions-legales.html" class="hover:text-white transition-colors">Mentions légales</a>
+        <a href="mentions-legales.html#confidentialite" class="hover:text-white transition-colors">Vie privée</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

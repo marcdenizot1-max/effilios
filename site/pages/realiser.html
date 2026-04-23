@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Effilios — Maîtrise d'œuvre CVC, plomberie, électricité. Calculs RE2020, HQE, BDNA. Bureau d'études à Poitiers." />
+  <title>Réaliser — Maîtrise d'œuvre — Effilios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eblue':  { DEFAULT: '#0B3D6B', 50: '#E8F0F8', 100: '#C5D8EE', 500: '#0B3D6B', 600: '#092F55' },
+            'egreen': { DEFAULT: '#00A878', 50: '#E0F7F1', 500: '#00A878', 600: '#008F66' },
+            'eslate': { DEFAULT: '#1E293B' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          boxShadow: { 'card': '0 4px 24px rgba(11,61,107,0.10)' },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-eslate bg-white antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="../index.html" aria-label="Effilios — Accueil">
+        <img src="https://effilios.fr/sites/default/files/logo_2025.png" alt="Logo Effilios" class="h-10 w-auto" onerror="this.onerror=null; this.parentElement.innerHTML='<span class=\'font-bold text-xl text-eblue\'>effilios<span class=\'text-egreen\'>.</span></span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600">
+        <div class="relative group">
+          <button class="flex items-center gap-1 px-3 py-2 text-eblue font-semibold rounded-lg bg-eblue-50">
+            Services <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-1 w-72 bg-white rounded-xl shadow-card border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50 py-2">
+            <a href="evaluer-decider.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-eblue">Évaluer &amp; Décider</a>
+            <a href="realiser.html" class="block px-4 py-2.5 text-sm font-semibold text-eblue bg-eblue-50">Réaliser</a>
+            <a href="controler-suivre.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-eblue">Contrôler &amp; Suivre</a>
+            <a href="bati-ancien.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-egreen">Bâti Ancien</a>
+            <a href="qai.html" class="block px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-egreen">Qualité Air Intérieur</a>
+          </div>
+        </div>
+        <a href="../index.html#references" class="px-3 py-2 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Références</a>
+        <a href="../index.html#equipe" class="px-3 py-2 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Équipe</a>
+      </nav>
+      <a href="contact.html" class="px-4 py-2 bg-eblue text-white text-sm font-semibold rounded-xl hover:bg-eblue-600 transition-colors">Nous contacter</a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="bg-slate-50 border-b border-slate-100 py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Fil d'Ariane" class="text-sm text-slate-500 flex items-center gap-2">
+        <a href="../index.html" class="hover:text-eblue transition-colors">Accueil</a>
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <span class="text-eblue font-medium">Réaliser</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-eblue to-eblue-700 py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <span class="inline-block px-3 py-1 bg-white/10 text-white/80 text-xs font-semibold rounded-full border border-white/20 mb-4">Pilier 2 / 3</span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4">Réaliser</h1>
+      <p class="text-lg text-blue-100 max-w-2xl">Conception et pilotage de vos projets techniques du neuf comme de la rénovation — de l'avant-projet à la réception, avec une exigence totale sur les performances atteintes.</p>
+    </div>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+    <!-- Intro -->
+    <div class="max-w-3xl mb-14">
+      <p class="text-slate-600 text-lg leading-relaxed">
+        Nos ingénieurs assurent la maîtrise d'œuvre complète des lots CVC, plomberie et électricité pour tout type d'ouvrage : bâtiment tertiaire, ERP, logement collectif ou infrastructure publique. À chaque phase, de la conception aux plans d'exécution, nous garantissons la cohérence technique et la conformité réglementaire.
+      </p>
+    </div>
+
+    <!-- Phases MOE -->
+    <div class="mb-14">
+      <h2 class="text-2xl font-extrabold text-slate-800 mb-6">Les phases de notre mission</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">ESQ</div><div class="text-xs text-slate-500">Esquisse</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">APS</div><div class="text-xs text-slate-500">Avant-Projet Sommaire</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">APD</div><div class="text-xs text-slate-500">Avant-Projet Définitif</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">PRO</div><div class="text-xs text-slate-500">Projet</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">ACT</div><div class="text-xs text-slate-500">Assistance Contrats Travaux</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">DET</div><div class="text-xs text-slate-500">Direction Exécution Travaux</div></div>
+        <div class="bg-eblue-50 rounded-xl p-3 text-center"><div class="text-xs font-bold text-eblue mb-1">AOR</div><div class="text-xs text-slate-500">Assistance aux Opérations de Réception</div></div>
+      </div>
+    </div>
+
+    <!-- Grille prestations -->
+    <div class="grid md:grid-cols-2 gap-6 mb-16">
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card hover:border-eblue transition-colors">
+        <div class="w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue mb-4">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        </div>
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Maîtrise d'œuvre CVC / Plomberie / Électricité</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Pilotage complet des lots techniques dans les projets neufs et de rénovation — neuf ou existant, tertiaire ou logement collectif.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Chauffage, ventilation, climatisation (CVC)</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Plomberie sanitaire, réseaux d'eau</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Électricité courants forts et faibles</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Études d'exécution avec dimensionnements</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card hover:border-eblue transition-colors">
+        <div class="w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue mb-4">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        </div>
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Calculs réglementaires RE2020 / RT Existant</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Réalisation des bilans thermiques complets pour maîtrise d'œuvre ou entreprises d'installations, en conformité avec la réglementation en vigueur.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Calcul RE2020 — bâtiments neufs résidentiels et tertiaires</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Calcul RT Existant — rénovation</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Bilans thermiques pour entreprises</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full mt-1.5 flex-shrink-0"></span>Optimisation des enveloppes et systèmes</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card hover:border-eblue transition-colors">
+        <div class="w-10 h-10 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mb-4">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        </div>
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Démarche HQE &amp; Certification</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Accompagnement des maîtres d'ouvrage visant à améliorer les performances environnementales, sociétales et économiques de leurs bâtiments.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Accompagnement à la certification HQE</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Démarche BREEAM, LEED sur demande</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Amélioration de la gouvernance environnementale</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Reporting RSE et performance carbone</li>
+        </ul>
+      </article>
+
+      <article class="bg-white border border-slate-100 rounded-2xl p-8 shadow-card hover:border-eblue transition-colors">
+        <div class="w-10 h-10 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mb-4">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/></svg>
+        </div>
+        <h2 class="text-xl font-bold text-slate-800 mb-3">BDNA &amp; ECRAINS</h2>
+        <p class="text-slate-500 text-sm leading-relaxed mb-4">Mise en œuvre de démarches territoriales visant à dynamiser les filières locales : énergie, eau, matériaux, confort, territoire et dimension sociale.</p>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Bâtiment Durable Nouvelle-Aquitaine (BDNA)</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>ECRAINS — accompagnateur agréé ADEME (QAI)</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Mobilisation des filières locales</li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-egreen rounded-full mt-1.5 flex-shrink-0"></span>Indicateurs de performance multi-critères</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="bg-eblue-50 rounded-2xl p-8 lg:p-12 text-center">
+      <h3 class="text-2xl font-extrabold text-eblue mb-3">Un projet de construction ou rénovation ?</h3>
+      <p class="text-slate-600 mb-6 max-w-xl mx-auto">Confier vos lots techniques à Effilios, c'est garantir une maîtrise d'œuvre rigoureuse du dessin à la réception.</p>
+      <a href="contact.html" class="inline-flex items-center gap-2 px-7 py-3.5 bg-eblue text-white font-bold rounded-xl hover:bg-eblue-600 transition-colors">
+        Prendre contact
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+
+    <!-- Navigation entre services -->
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-between">
+      <a href="evaluer-decider.html" class="inline-flex items-center gap-2 text-slate-500 font-medium text-sm hover:text-eblue hover:underline">
+        <svg class="w-4 h-4 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        Étape précédente : Évaluer &amp; Décider
+      </a>
+      <a href="controler-suivre.html" class="inline-flex items-center gap-2 text-eblue font-semibold text-sm hover:underline">
+        Étape suivante : Contrôler &amp; Suivre <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Footer minimal -->
+  <footer class="bg-eslate text-slate-400 text-sm py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <span>© 2025 Effilios — SIREN 501596555 — 38 passage du Belvédère, 86000 Poitiers</span>
+      <div class="flex gap-4">
+        <a href="mentions-legales.html" class="hover:text-white transition-colors">Mentions légales</a>
+        <a href="mentions-legales.html#confidentialite" class="hover:text-white transition-colors">Vie privée</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

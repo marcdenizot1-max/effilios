@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contactez Effilios — Bureau d'études énergie et bâtiment à Poitiers. Un ingénieur chargé d'affaires vous répond sous 24 h." />
+  <title>Nous contacter — Effilios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eblue':  { DEFAULT: '#0B3D6B', 50: '#E8F0F8', 100: '#C5D8EE', 500: '#0B3D6B', 600: '#092F55' },
+            'egreen': { DEFAULT: '#00A878', 50: '#E0F7F1', 500: '#00A878', 600: '#008F66' },
+            'eamber': { DEFAULT: '#F59E0B', 50: '#FFFBEB', 500: '#F59E0B' },
+            'eslate': { DEFAULT: '#1E293B' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-eslate bg-white antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="../index.html" aria-label="Effilios — Accueil">
+        <img src="https://effilios.fr/sites/default/files/logo_2025.png" alt="Logo Effilios" class="h-10 w-auto" onerror="this.onerror=null; this.parentElement.innerHTML='<span class=\'font-bold text-xl text-eblue\'>effilios<span class=\'text-egreen\'>.</span></span>'" />
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="evaluer-decider.html" class="hover:text-eblue transition-colors">Services</a>
+        <a href="../index.html#references" class="hover:text-eblue transition-colors">Références</a>
+        <a href="../index.html#equipe" class="hover:text-eblue transition-colors">Équipe</a>
+        <a href="carrieres.html" class="hover:text-eblue transition-colors">Carrières</a>
+      </nav>
+      <a href="contact.html" class="px-4 py-2 bg-eblue text-white text-sm font-semibold rounded-xl hover:bg-eblue-600 transition-colors">Nous contacter</a>
+    </div>
+  </header>
+
+  <!-- Hero page -->
+  <section class="bg-eblue py-16 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 text-white/80 text-xs font-semibold rounded-full mb-4 border border-white/20">
+        <span class="w-1.5 h-1.5 bg-egreen rounded-full"></span>
+        Réponse sous 24 h ouvrées
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Entamez la conversation</h1>
+      <p class="text-blue-100 text-lg">Décrivez votre projet ou votre besoin — un ingénieur chargé d'affaires prendra contact avec vous au plus vite.</p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid lg:grid-cols-3 gap-10">
+
+      <!-- Formulaire -->
+      <div class="lg:col-span-2">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+          <h2 class="text-xl font-bold text-slate-800 mb-6">Votre demande</h2>
+          <form action="#" method="POST" class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="raison-sociale" class="block text-sm font-semibold text-slate-700 mb-1.5">Raison sociale <span class="text-red-500">*</span></label>
+                <input type="text" id="raison-sociale" name="raison_sociale" required placeholder="Votre organisation" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all" />
+              </div>
+              <div>
+                <label for="contact-nom" class="block text-sm font-semibold text-slate-700 mb-1.5">Personne à contacter <span class="text-red-500">*</span></label>
+                <input type="text" id="contact-nom" name="contact_nom" required placeholder="Prénom Nom" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all" />
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="fonction" class="block text-sm font-semibold text-slate-700 mb-1.5">Fonction</label>
+                <input type="text" id="fonction" name="fonction" placeholder="Directeur technique, DPE…" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all" />
+              </div>
+              <div>
+                <label for="telephone" class="block text-sm font-semibold text-slate-700 mb-1.5">Téléphone <span class="text-red-500">*</span></label>
+                <input type="tel" id="telephone" name="telephone" required placeholder="06 00 00 00 00" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all" />
+              </div>
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-semibold text-slate-700 mb-1.5">Adresse e-mail <span class="text-red-500">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="vous@organisation.fr" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all" />
+            </div>
+            <div>
+              <label for="type-projet" class="block text-sm font-semibold text-slate-700 mb-1.5">Type de projet</label>
+              <select id="type-projet" name="type_projet" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all bg-white text-slate-700">
+                <option value="">— Sélectionnez un service —</option>
+                <optgroup label="Évaluer &amp; Décider">
+                  <option value="amo-energie">AMO Énergie &amp; Programmation</option>
+                  <option value="audit-energetique">Audit énergétique (décret Tertiaire / ECB)</option>
+                  <option value="std">Simulation thermique dynamique (STD)</option>
+                  <option value="faisabilite-enr">Faisabilité ENR / Réseau de Chaleur Urbain</option>
+                </optgroup>
+                <optgroup label="Réaliser">
+                  <option value="moe-cvc">Maîtrise d'œuvre CVC / Plomberie / Électricité</option>
+                  <option value="calculs-re2020">Calculs RE2020 / RT Existant</option>
+                  <option value="hqe">Démarche HQE</option>
+                  <option value="bdna">Accompagnement BDNA</option>
+                </optgroup>
+                <optgroup label="Contrôler &amp; Suivre">
+                  <option value="commissionnement">Commissionnement / Rétro-commissionnement</option>
+                  <option value="amo-exploitation">AMO Exploitation / Maintenance</option>
+                  <option value="management-energie">Management de l'énergie</option>
+                </optgroup>
+                <optgroup label="Spécialités">
+                  <option value="bati-ancien">Bâti Ancien / Monuments Historiques</option>
+                  <option value="qai">Qualité de l'Air Intérieur (QAI / ECRAINS)</option>
+                </optgroup>
+                <option value="autre">Autre / Non défini</option>
+              </select>
+            </div>
+            <div>
+              <label for="observations" class="block text-sm font-semibold text-slate-700 mb-1.5">Description de votre projet</label>
+              <textarea id="observations" name="observations" rows="5" placeholder="Décrivez votre projet, le contexte, vos attentes, le calendrier envisagé…" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-eblue/30 focus:border-eblue outline-none transition-all resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-eblue text-white font-bold rounded-xl hover:bg-eblue-600 transition-colors text-base">
+              Envoyer ma demande
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+            <p class="text-xs text-slate-400 text-center">* Champs obligatoires. Vos données sont utilisées exclusivement pour répondre à votre demande.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Informations contact -->
+      <div class="space-y-5">
+        <div class="bg-eblue-50 rounded-2xl p-6">
+          <h3 class="font-bold text-slate-800 mb-4">Coordonnées</h3>
+          <div class="space-y-3">
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-eblue mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <address class="not-italic text-sm text-slate-600">38 passage du Belvédère<br/>86000 Poitiers</address>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-eblue flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+33549032286" class="text-sm font-semibold text-eblue hover:underline">05 49 03 22 86</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-egreen-50 rounded-2xl p-6">
+          <h3 class="font-bold text-slate-800 mb-2">Délai de réponse</h3>
+          <p class="text-sm text-slate-600">Un ingénieur chargé d'affaires vous contacte <strong>sous 24 h ouvrées</strong> pour analyser votre besoin.</p>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-6">
+          <h3 class="font-bold text-slate-800 mb-3">Qualification OPQIBI</h3>
+          <p class="text-sm text-slate-600 mb-3">Nos qualifications garantissent un niveau de compétence vérifié par un organisme indépendant.</p>
+          <a href="https://www.opqibi.com/fiche/2298" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-eblue hover:underline">Voir notre fiche OPQIBI n°2298 ↗</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer minimal -->
+  <footer class="bg-eslate text-slate-400 text-sm py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <span>© 2025 Effilios — SIREN 501596555</span>
+      <div class="flex gap-4">
+        <a href="mentions-legales.html" class="hover:text-white transition-colors">Mentions légales</a>
+        <a href="mentions-legales.html#confidentialite" class="hover:text-white transition-colors">Vie privée</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

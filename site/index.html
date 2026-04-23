@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Effilios — Bureau d'études spécialisé en énergie et environnement du bâtiment. Audits énergétiques, maîtrise d'œuvre CVC, QAI, bâti ancien. Poitiers (86)." />
+  <meta name="keywords" content="bureau d'études énergie, audit énergétique, maîtrise d'œuvre CVC, QAI, RE2020, HQE, Poitiers, Nouvelle-Aquitaine, collectivités, tertiaire" />
+  <title>Effilios — Ingénierie Énergie &amp; Bâtiment | Poitiers</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eblue':  { DEFAULT: '#0B3D6B', 50: '#E8F0F8', 100: '#C5D8EE', 500: '#0B3D6B', 600: '#092F55', 700: '#061E38' },
+            'egreen': { DEFAULT: '#00A878', 50: '#E0F7F1', 100: '#B3ECDB', 500: '#00A878', 600: '#008F66', 700: '#006B4D' },
+            'eamber': { DEFAULT: '#F59E0B', 50: '#FFFBEB', 500: '#F59E0B', 600: '#D97706' },
+            'eslate': { DEFAULT: '#1E293B', 500: '#1E293B', 600: '#0F172A' },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 4px 24px rgba(11,61,107,0.10)',
+            'card-hover': '0 8px 40px rgba(11,61,107,0.18)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Dégradé hero */
+    .hero-gradient {
+      background: linear-gradient(135deg, #0B3D6B 0%, #092F55 50%, #061E38 100%);
+    }
+    /* Trait décoratif vert */
+    .accent-bar::before {
+      content: '';
+      display: block;
+      width: 48px;
+      height: 4px;
+      background: #00A878;
+      border-radius: 2px;
+      margin-bottom: 1rem;
+    }
+    /* Carte service hover */
+    .service-card { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 12px 48px rgba(11,61,107,0.18); }
+    /* Compteur chiffres clés */
+    .stat-number { font-variant-numeric: tabular-nums; }
+    /* Navigation active */
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0;
+      width: 0; height: 2px;
+      background: #00A878;
+      transition: width 0.25s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+    /* Mobile menu */
+    #mobile-menu { transition: max-height 0.35s ease, opacity 0.35s ease; }
+  </style>
+</head>
+
+<body class="font-sans text-eslate bg-white antialiased">
+
+  <!-- ═══════════════════════════════ HEADER / NAV ═══════════════════════════════ -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm" id="header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 flex-shrink-0" aria-label="Effilios — Accueil">
+          <img
+            src="https://effilios.fr/sites/default/files/logo_2025.png"
+            alt="Logo Effilios — bureau d'études énergie et bâtiment"
+            class="h-10 lg:h-12 w-auto"
+            onerror="this.onerror=null; this.src=''; this.parentElement.innerHTML='<span class=\'text-eblue font-bold text-2xl tracking-tight\'>effilios</span><span class=\'text-egreen font-bold text-2xl\'>.</span>'"
+          />
+        </a>
+
+        <!-- Navigation desktop -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Navigation principale">
+          <!-- Dropdown Services -->
+          <div class="relative group">
+            <button class="nav-link flex items-center gap-1 px-4 py-2 text-sm font-medium text-slate-700 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">
+              Nos services
+              <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <!-- Mega-menu services -->
+            <div class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[680px] bg-white rounded-2xl shadow-card border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 p-6 grid grid-cols-2 gap-4">
+              <a href="pages/evaluer-decider.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-eblue-50 group/item transition-colors">
+                <span class="flex-shrink-0 w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue group-hover/item:bg-eblue group-hover/item:text-white transition-colors">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                </span>
+                <div>
+                  <div class="font-semibold text-slate-800 text-sm">Évaluer &amp; Décider</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Audits, diagnostics, études de faisabilité</div>
+                </div>
+              </a>
+              <a href="pages/realiser.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-eblue-50 group/item transition-colors">
+                <span class="flex-shrink-0 w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue group-hover/item:bg-eblue group-hover/item:text-white transition-colors">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                </span>
+                <div>
+                  <div class="font-semibold text-slate-800 text-sm">Réaliser</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Maîtrise d'œuvre CVC, plomberie, électricité</div>
+                </div>
+              </a>
+              <a href="pages/controler-suivre.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-eblue-50 group/item transition-colors">
+                <span class="flex-shrink-0 w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue group-hover/item:bg-eblue group-hover/item:text-white transition-colors">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </span>
+                <div>
+                  <div class="font-semibold text-slate-800 text-sm">Contrôler &amp; Suivre</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Commissionnement, management de l'énergie</div>
+                </div>
+              </a>
+              <a href="pages/bati-ancien.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-egreen-50 group/item transition-colors">
+                <span class="flex-shrink-0 w-10 h-10 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen group-hover/item:bg-egreen group-hover/item:text-white transition-colors">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                </span>
+                <div>
+                  <div class="font-semibold text-slate-800 text-sm">Bâti Ancien &amp; Patrimoine</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Monuments historiques, hygrothermie</div>
+                </div>
+              </a>
+              <a href="pages/qai.html" class="flex items-start gap-3 p-3 rounded-xl hover:bg-egreen-50 group/item transition-colors col-span-2">
+                <span class="flex-shrink-0 w-10 h-10 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+                </span>
+                <div>
+                  <div class="font-semibold text-slate-800 text-sm">Qualité de l'Air Intérieur (QAI)</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Tests in-situ, études prédictives, accompagnement ECRAINS (ADEME)</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="#references" class="nav-link px-4 py-2 text-sm font-medium text-slate-700 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Références</a>
+          <a href="#equipe" class="nav-link px-4 py-2 text-sm font-medium text-slate-700 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">L'équipe</a>
+          <a href="pages/carrieres.html" class="nav-link px-4 py-2 text-sm font-medium text-slate-700 hover:text-eblue rounded-lg hover:bg-eblue-50 transition-colors">Carrières</a>
+        </nav>
+
+        <!-- CTA desktop -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="tel:+33549032286" class="flex items-center gap-2 text-sm font-medium text-slate-600 hover:text-eblue transition-colors">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            05 49 03 22 86
+          </a>
+          <a href="pages/contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 bg-eblue text-white text-sm font-semibold rounded-xl hover:bg-eblue-600 transition-colors shadow-sm">
+            Entamez la conversation
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Burger mobile -->
+        <button id="burger-btn" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobile-menu" class="lg:hidden max-h-0 overflow-hidden opacity-0 bg-white border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+        <a href="pages/evaluer-decider.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-eblue-50 hover:text-eblue">Évaluer &amp; Décider</a>
+        <a href="pages/realiser.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-eblue-50 hover:text-eblue">Réaliser</a>
+        <a href="pages/controler-suivre.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-eblue-50 hover:text-eblue">Contrôler &amp; Suivre</a>
+        <a href="pages/bati-ancien.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-egreen-50 hover:text-egreen">Bâti Ancien &amp; Patrimoine</a>
+        <a href="pages/qai.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-egreen-50 hover:text-egreen">Qualité de l'Air Intérieur</a>
+        <div class="border-t border-slate-100 mt-2 pt-2">
+          <a href="#references" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 block">Références</a>
+          <a href="#equipe" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 block">L'équipe</a>
+          <a href="pages/carrieres.html" class="px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 block">Carrières</a>
+        </div>
+        <a href="pages/contact.html" class="mt-2 w-full text-center px-5 py-3 bg-eblue text-white font-semibold rounded-xl hover:bg-eblue-600 transition-colors">
+          Entamez la conversation →
+        </a>
+        <a href="tel:+33549032286" class="text-center text-sm text-slate-500 py-2">05 49 03 22 86</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+    <section class="hero-gradient relative overflow-hidden min-h-[88vh] flex items-center" aria-labelledby="hero-title">
+      <!-- Formes décoratives -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="absolute -top-32 -right-32 w-[600px] h-[600px] rounded-full bg-white/5"></div>
+        <div class="absolute bottom-0 -left-20 w-[400px] h-[400px] rounded-full bg-egreen/10"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full border border-white/5"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20 lg:py-28 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Texte hero -->
+          <div>
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-egreen/20 text-egreen text-xs font-semibold rounded-full mb-6 border border-egreen/30">
+              <span class="w-1.5 h-1.5 bg-egreen rounded-full animate-pulse"></span>
+              Bureau d'études · Poitiers &amp; Nouvelle-Aquitaine
+            </span>
+            <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+              L'ingénierie énergie<br/>
+              <span class="text-transparent bg-clip-text" style="background-image: linear-gradient(90deg, #00A878, #34D399);">
+                au service de votre bâtiment
+              </span>
+            </h1>
+            <p class="text-lg text-blue-100 mb-8 max-w-xl leading-relaxed">
+              Effilios accompagne les collectivités et le secteur tertiaire à chaque étape de leurs projets — du diagnostic initial à l'optimisation en exploitation — pour des bâtiments performants, conformes et durables.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="pages/contact.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 bg-egreen text-white font-bold rounded-xl hover:bg-egreen-600 transition-colors shadow-lg shadow-egreen/30 text-base">
+                Parlez à un ingénieur
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+              <a href="#services" class="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white/10 text-white font-semibold rounded-xl hover:bg-white/20 transition-colors border border-white/20 backdrop-blur-sm text-base">
+                Découvrir nos services
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+            </div>
+
+            <!-- Badges confiance -->
+            <div class="flex flex-wrap gap-4 mt-10 items-center">
+              <div class="flex items-center gap-2 text-blue-200 text-sm">
+                <svg class="w-4 h-4 text-egreen" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Qualifié OPQIBI
+              </div>
+              <div class="flex items-center gap-2 text-blue-200 text-sm">
+                <svg class="w-4 h-4 text-egreen" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Accompagnateur ECRAINS agréé
+              </div>
+              <div class="flex items-center gap-2 text-blue-200 text-sm">
+                <svg class="w-4 h-4 text-egreen" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Formateurs RGE agréés
+              </div>
+            </div>
+          </div>
+
+          <!-- Image hero -->
+          <div class="hidden lg:block relative">
+            <div class="relative w-full aspect-square max-w-lg mx-auto">
+              <div class="absolute inset-0 bg-gradient-to-br from-egreen/20 to-eblue/20 rounded-3xl"></div>
+              <img
+                src="https://effilios.fr/sites/default/files/Designer.png"
+                alt="Ingénieur Effilios réalisant une analyse thermique d'un bâtiment"
+                class="relative z-10 w-full h-full object-contain rounded-3xl p-4"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <!-- Carte flottante stat -->
+              <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-card z-20 min-w-[160px]">
+                <div class="text-3xl font-extrabold text-eblue stat-number">14</div>
+                <div class="text-sm text-slate-500 font-medium">Ingénieurs &amp; experts</div>
+              </div>
+              <div class="absolute -top-6 -right-6 bg-egreen rounded-2xl p-4 shadow-card z-20 min-w-[160px]">
+                <div class="text-3xl font-extrabold text-white stat-number">18+</div>
+                <div class="text-sm text-green-100 font-medium">Clients de référence</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vague de transition -->
+      <div class="absolute bottom-0 left-0 right-0" aria-hidden="true">
+        <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+          <path d="M0 60L1440 60L1440 20C1200 60 960 0 720 20C480 40 240 0 0 20L0 60Z" fill="white"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ CHIFFRES CLÉS ═══════════════════════════════ -->
+    <section class="py-12 bg-white" aria-label="Chiffres clés Effilios">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="text-center p-6 rounded-2xl bg-eblue-50">
+            <div class="text-4xl font-extrabold text-eblue stat-number mb-1">14</div>
+            <div class="text-sm font-medium text-slate-600">Experts pluridisciplinaires</div>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-egreen-50">
+            <div class="text-4xl font-extrabold text-egreen stat-number mb-1">18+</div>
+            <div class="text-sm font-medium text-slate-600">Clients de référence</div>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-eamber-50">
+            <div class="text-4xl font-extrabold text-eamber stat-number mb-1">4</div>
+            <div class="text-sm font-medium text-slate-600">Domaines d'expertise</div>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-slate-50">
+            <div class="text-4xl font-extrabold text-eslate stat-number mb-1">RE2020</div>
+            <div class="text-sm font-medium text-slate-600">Habilitation réglementaire</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ SERVICES ═══════════════════════════════ -->
+    <section id="services" class="py-20 bg-slate-50" aria-labelledby="services-title">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- En-tête section -->
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-egreen font-semibold text-sm uppercase tracking-widest">Ce que nous faisons</span>
+          <h2 id="services-title" class="text-3xl sm:text-4xl font-extrabold text-eslate mt-3 mb-4">
+            Un accompagnement global,<br/>du diagnostic à l'exploitation
+          </h2>
+          <p class="text-slate-500 text-lg">Nos ingénieurs interviennent à toutes les phases de votre projet, en parfaite maîtrise des enjeux techniques, réglementaires et économiques.</p>
+        </div>
+
+        <!-- Grille de services -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Évaluer & Décider -->
+          <a href="pages/evaluer-decider.html" class="service-card bg-white rounded-2xl p-8 shadow-card group block">
+            <div class="w-12 h-12 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue mb-5 group-hover:bg-eblue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">Évaluer &amp; Décider</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-4">Diagnostics et analyses préalables pour sécuriser vos décisions d'investissement. Audits énergétiques, simulations thermiques dynamiques, études de faisabilité ENR/RCU.</p>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>AMO Énergie &amp; Programmation</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Audits énergétiques (décret Tertiaire, ECB)</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Simulations thermiques dynamiques (STD)</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Faisabilités ENR &amp; Réseaux de Chaleur</li>
+            </ul>
+            <div class="mt-5 flex items-center gap-1 text-eblue text-sm font-semibold group-hover:gap-2 transition-all">
+              En savoir plus <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- Réaliser -->
+          <a href="pages/realiser.html" class="service-card bg-white rounded-2xl p-8 shadow-card group block">
+            <div class="w-12 h-12 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue mb-5 group-hover:bg-eblue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">Réaliser</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-4">Maîtrise d'œuvre complète pour les lots techniques (CVC, plomberie, électricité) dans le neuf et la rénovation, avec démarche HQE et BDNA.</p>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Maîtrise d'œuvre CVC, plomberie, électricité</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Calculs réglementaires RE2020 / RT Existant</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Démarche HQE &amp; certification</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Accompagnement BDNA &amp; ECRAINS</li>
+            </ul>
+            <div class="mt-5 flex items-center gap-1 text-eblue text-sm font-semibold group-hover:gap-2 transition-all">
+              En savoir plus <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- Contrôler & Suivre -->
+          <a href="pages/controler-suivre.html" class="service-card bg-white rounded-2xl p-8 shadow-card group block">
+            <div class="w-12 h-12 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue mb-5 group-hover:bg-eblue group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">Contrôler &amp; Suivre</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-4">Garantir que vos installations tiennent leurs promesses : performance vérifiée, contrats maîtrisés, factures optimisées.</p>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Commissionnement &amp; rétro-commissionnement</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>AMO Exploitation / Maintenance (P1, P2, P3)</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Management de l'énergie</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-eblue rounded-full flex-shrink-0"></span>Suivi des consommations &amp; indicateurs</li>
+            </ul>
+            <div class="mt-5 flex items-center gap-1 text-eblue text-sm font-semibold group-hover:gap-2 transition-all">
+              En savoir plus <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- Bâti Ancien -->
+          <a href="pages/bati-ancien.html" class="service-card bg-white rounded-2xl p-8 shadow-card group block border-l-4 border-egreen">
+            <div class="w-12 h-12 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen mb-5 group-hover:bg-egreen group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <span class="inline-block px-2 py-0.5 bg-egreen-50 text-egreen text-xs font-semibold rounded mb-3">Spécialité</span>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">Bâti Ancien &amp; Patrimoine</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-4">Une approche sur mesure intégrant le comportement hygroscopique global des parois, en partenariat avec des experts patrimoine reconnus. Monuments historiques, rénovation lourde.</p>
+            <div class="mt-5 flex items-center gap-1 text-egreen text-sm font-semibold group-hover:gap-2 transition-all">
+              En savoir plus <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- QAI -->
+          <a href="pages/qai.html" class="service-card bg-white rounded-2xl p-8 shadow-card group block border-l-4 border-egreen md:col-span-1 lg:col-span-2">
+            <div class="flex flex-col lg:flex-row lg:items-start gap-6">
+              <div class="flex-shrink-0">
+                <div class="w-12 h-12 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen group-hover:bg-egreen group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+                </div>
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-egreen-50 text-egreen text-xs font-semibold rounded mb-3">Spécialité</span>
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Qualité de l'Air Intérieur (QAI)</h3>
+                <p class="text-slate-500 text-sm leading-relaxed mb-4">Mesures in-situ des polluants, études prédictives post-travaux et accompagnement ECRAINS (démarche ADEME). Pour les ERP, les bureaux et les établissements scolaires et hospitaliers.</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full">Tests polluants in-situ</span>
+                  <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full">Études prédictives</span>
+                  <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full">Accompagnateur ECRAINS</span>
+                  <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs rounded-full">Dimensionnement ventilation</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 flex items-center gap-1 text-egreen text-sm font-semibold group-hover:gap-2 transition-all">
+              En savoir plus <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ POURQUOI EFFILIOS ═══════════════════════════════ -->
+    <section class="py-20 bg-white" aria-labelledby="why-title">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+          <!-- Texte -->
+          <div>
+            <span class="text-egreen font-semibold text-sm uppercase tracking-widest">Pourquoi nous choisir</span>
+            <h2 id="why-title" class="text-3xl sm:text-4xl font-extrabold text-eslate mt-3 mb-6 accent-bar">
+              Une équipe pluridisciplinaire,<br/>un engagement total
+            </h2>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Chez Effilios, l'ingénierie ne se limite pas aux calculs. Nous nous impliquons aux côtés de la maîtrise d'ouvrage pour garantir que chaque projet atteint ses objectifs : économies d'énergie mesurables, confort des occupants, conformité réglementaire et valorisation du patrimoine.
+            </p>
+            <div class="space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-eblue-50 rounded-xl flex items-center justify-center text-eblue">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 mb-1">Approche globale sur-mesure</h3>
+                  <p class="text-sm text-slate-500">De l'AMO à la réception des travaux, nos ingénieurs restent vos interlocuteurs uniques, coordonnant l'ensemble des lots techniques.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-egreen-50 rounded-xl flex items-center justify-center text-egreen">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 mb-1">Qualifications &amp; certifications reconnues</h3>
+                  <p class="text-sm text-slate-500">Qualifié OPQIBI, accompagnateur agréé ECRAINS, formateurs RGE — des accréditations qui garantissent notre niveau d'exigence.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-10 h-10 bg-eamber-50 rounded-xl flex items-center justify-center text-eamber">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 mb-1">Ancrage territorial fort</h3>
+                  <p class="text-sm text-slate-500">14 experts basés à Poitiers, intervenant en Nouvelle-Aquitaine et au-delà, avec une connaissance fine du tissu local des collectivités et des acteurs du bâtiment.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visuel certifications -->
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-eblue-50 rounded-2xl p-6 text-center">
+              <div class="text-5xl font-extrabold text-eblue mb-2">OPQIBI</div>
+              <div class="text-sm text-slate-600 font-medium">Qualifié ingénierie</div>
+              <div class="text-xs text-slate-400 mt-1">Fiche n°2298</div>
+            </div>
+            <div class="bg-egreen-50 rounded-2xl p-6 text-center">
+              <div class="text-4xl font-extrabold text-egreen mb-2">ECRAINS</div>
+              <div class="text-sm text-slate-600 font-medium">Accompagnateur agréé</div>
+              <div class="text-xs text-slate-400 mt-1">Démarche ADEME QAI</div>
+            </div>
+            <div class="bg-slate-50 rounded-2xl p-6 text-center">
+              <div class="text-4xl font-extrabold text-slate-700 mb-2">RGE</div>
+              <div class="text-sm text-slate-600 font-medium">Formateurs agréés</div>
+              <div class="text-xs text-slate-400 mt-1">ENSI, IUT, IPTIC</div>
+            </div>
+            <div class="bg-eamber-50 rounded-2xl p-6 text-center">
+              <div class="text-4xl font-extrabold text-eamber mb-2">RE2020</div>
+              <div class="text-sm text-slate-600 font-medium">Habilité réglementation</div>
+              <div class="text-xs text-slate-400 mt-1">Thermique &amp; environnement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ RÉFÉRENCES CLIENTS ═══════════════════════════════ -->
+    <section id="references" class="py-20 bg-slate-50" aria-labelledby="ref-title">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-egreen font-semibold text-sm uppercase tracking-widest">Ils nous font confiance</span>
+          <h2 id="ref-title" class="text-3xl sm:text-4xl font-extrabold text-eslate mt-3 mb-4">
+            Des références qui parlent d'elles-mêmes
+          </h2>
+          <p class="text-slate-500">Collectivités, établissements publics, promoteurs privés — Effilios accompagne les projets les plus exigeants depuis plus de 15 ans.</p>
+        </div>
+
+        <!-- Grille clients -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <!-- Chaque client -->
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Ville de Poitiers</div>
+            <div class="text-xs text-slate-400 mt-0.5">Collectivité</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Syndicat d'Énergie de la Vienne</div>
+            <div class="text-xs text-slate-400 mt-0.5">Collectivité</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Conseil de la Sarthe</div>
+            <div class="text-xs text-slate-400 mt-0.5">Collectivité</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Région Nouvelle-Aquitaine</div>
+            <div class="text-xs text-slate-400 mt-0.5">Collectivité</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">CH Henri Laborit</div>
+            <div class="text-xs text-slate-400 mt-0.5">Santé publique</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Université de Poitiers</div>
+            <div class="text-xs text-slate-400 mt-0.5">Enseignement sup.</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">ZooParc de Beauval</div>
+            <div class="text-xs text-slate-400 mt-0.5">Tourisme</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Bouygues Immobilier</div>
+            <div class="text-xs text-slate-400 mt-0.5">Promotion</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">ICADE</div>
+            <div class="text-xs text-slate-400 mt-0.5">Immobilier</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Crédit Agricole Immobilier</div>
+            <div class="text-xs text-slate-400 mt-0.5">Immobilier</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Réalités Promotion</div>
+            <div class="text-xs text-slate-400 mt-0.5">Promotion</div>
+          </div>
+          <div class="bg-white rounded-xl p-4 text-center shadow-sm hover:shadow-card transition-shadow">
+            <div class="text-xs font-semibold text-slate-600 leading-tight">Ekidom</div>
+            <div class="text-xs text-slate-400 mt-0.5">Bailleur social</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ ÉQUIPE ═══════════════════════════════ -->
+    <section id="equipe" class="py-20 bg-white" aria-labelledby="team-title">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-egreen font-semibold text-sm uppercase tracking-widest">L'équipe</span>
+          <h2 id="team-title" class="text-3xl sm:text-4xl font-extrabold text-eslate mt-3 mb-4">
+            14 experts à votre service
+          </h2>
+          <p class="text-slate-500">Une équipe pluridisciplinaire d'ingénieurs et de chargés d'affaires, formés en continu aux évolutions réglementaires et techniques du secteur.</p>
+        </div>
+
+        <!-- Direction -->
+        <div class="mb-10">
+          <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-widest mb-4">Direction</h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="bg-eblue-50 rounded-2xl p-6 flex items-center gap-4">
+              <div class="w-12 h-12 bg-eblue rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">FJ</div>
+              <div>
+                <div class="font-bold text-slate-800">Franck Jusiak</div>
+                <div class="text-sm text-slate-500">Fondateur</div>
+              </div>
+            </div>
+            <div class="bg-eblue-50 rounded-2xl p-6 flex items-center gap-4">
+              <div class="w-12 h-12 bg-eblue rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">ED</div>
+              <div>
+                <div class="font-bold text-slate-800">Éric Duverger</div>
+                <div class="text-sm text-slate-500">Directeur</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chargés d'affaires -->
+        <div>
+          <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-widest mb-4">Ingénieurs chargés d'affaires</h3>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">JL</div>
+              <div class="text-sm font-semibold text-slate-700">Julien Lhomond</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">BG</div>
+              <div class="text-sm font-semibold text-slate-700">Boris Gauvineau</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">ML</div>
+              <div class="text-sm font-semibold text-slate-700">Mathieu Lacouture</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">AP</div>
+              <div class="text-sm font-semibold text-slate-700">Antoine Pain</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">AP</div>
+              <div class="text-sm font-semibold text-slate-700">Antoine Pouponnot</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">NC</div>
+              <div class="text-sm font-semibold text-slate-700">Nils Chardin</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">FM</div>
+              <div class="text-sm font-semibold text-slate-700">Flavien Martineau</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">FM</div>
+              <div class="text-sm font-semibold text-slate-700">Florie Martinez</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">QS</div>
+              <div class="text-sm font-semibold text-slate-700">Quentin Sauvrezy</div>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 text-center">
+              <div class="w-10 h-10 bg-eblue-100 rounded-full flex items-center justify-center text-eblue font-bold text-sm mx-auto mb-2">GF</div>
+              <div class="text-sm font-semibold text-slate-700">Guillaume Faustin-Leybach</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA recrutement -->
+        <div class="mt-10 text-center">
+          <p class="text-slate-500 mb-4">Vous souhaitez rejoindre une équipe d'experts engagés ?</p>
+          <a href="pages/carrieres.html" class="inline-flex items-center gap-2 px-6 py-3 border-2 border-eblue text-eblue font-semibold rounded-xl hover:bg-eblue hover:text-white transition-colors">
+            Voir les opportunités
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ ASSOCIATIONS ═══════════════════════════════ -->
+    <section class="py-12 bg-slate-50 border-y border-slate-100" aria-label="Affiliations professionnelles">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-sm text-slate-400 uppercase tracking-widest mb-6">Affiliations professionnelles</p>
+        <div class="flex flex-wrap justify-center items-center gap-8">
+          <span class="text-lg font-bold text-slate-600 hover:text-eblue transition-colors cursor-default">ICO</span>
+          <span class="text-slate-300">|</span>
+          <span class="text-lg font-bold text-slate-600 hover:text-eblue transition-colors cursor-default">AICVF</span>
+          <span class="text-slate-300">|</span>
+          <span class="text-lg font-bold text-slate-600 hover:text-eblue transition-colors cursor-default">Odeys</span>
+          <span class="text-slate-300">|</span>
+          <a href="https://www.opqibi.com/fiche/2298" target="_blank" rel="noopener noreferrer" class="text-lg font-bold text-slate-600 hover:text-eblue transition-colors">OPQIBI n°2298 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ CTA CONTACT ═══════════════════════════════ -->
+    <section class="py-20 bg-eblue relative overflow-hidden" aria-labelledby="cta-title">
+      <!-- Formes décoratives -->
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-egreen/10 rounded-full translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full -translate-x-1/2 translate-y-1/2"></div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 text-white/80 text-xs font-semibold rounded-full mb-6 border border-white/20">
+          <span class="w-1.5 h-1.5 bg-egreen rounded-full"></span>
+          Réponse garantie sous 24 h ouvrées
+        </span>
+        <h2 id="cta-title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6">
+          Votre projet mérite l'expertise<br/>d'un ingénieur dédié
+        </h2>
+        <p class="text-lg text-blue-100 mb-10 max-w-2xl mx-auto">
+          Confiez-nous vos attentes : un ingénieur chargé d'affaires vous contactera au plus vite pour analyser vos besoins et vous proposer une approche adaptée.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="pages/contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-egreen text-white font-bold rounded-xl hover:bg-egreen-600 transition-colors shadow-lg shadow-egreen/30 text-base">
+            Entamez la conversation
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </a>
+          <a href="tel:+33549032286" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 text-white font-semibold rounded-xl hover:bg-white/20 transition-colors border border-white/30 text-base">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            05 49 03 22 86
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="bg-eslate text-white" aria-label="Pied de page Effilios">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+
+        <!-- Colonne 1 — Identité -->
+        <div class="lg:col-span-1">
+          <a href="index.html" class="flex items-center gap-2 mb-4">
+            <img
+              src="https://effilios.fr/sites/default/files/logo_2025.png"
+              alt="Logo Effilios"
+              class="h-10 w-auto brightness-200 grayscale"
+              onerror="this.onerror=null; this.parentElement.innerHTML='<span class=\'font-bold text-xl\'>effilios<span class=\'text-egreen\'>.</span></span>'"
+            />
+          </a>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            Spécialiste en énergie et environnement du bâtiment, basé à Poitiers depuis plus de 15 ans.
+          </p>
+          <address class="text-sm text-slate-400 not-italic space-y-1">
+            <div>38 passage du Belvédère</div>
+            <div>86000 Poitiers</div>
+            <a href="tel:+33549032286" class="hover:text-white transition-colors block">05 49 03 22 86</a>
+          </address>
+        </div>
+
+        <!-- Colonne 2 — Services -->
+        <div>
+          <h3 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Nos services</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="pages/evaluer-decider.html" class="hover:text-white transition-colors">Évaluer &amp; Décider</a></li>
+            <li><a href="pages/realiser.html" class="hover:text-white transition-colors">Réaliser</a></li>
+            <li><a href="pages/controler-suivre.html" class="hover:text-white transition-colors">Contrôler &amp; Suivre</a></li>
+            <li><a href="pages/bati-ancien.html" class="hover:text-white transition-colors">Bâti Ancien &amp; Patrimoine</a></li>
+            <li><a href="pages/qai.html" class="hover:text-white transition-colors">Qualité de l'Air Intérieur</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 — Liens utiles -->
+        <div>
+          <h3 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Liens utiles</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#references" class="hover:text-white transition-colors">Références clients</a></li>
+            <li><a href="#equipe" class="hover:text-white transition-colors">L'équipe</a></li>
+            <li><a href="pages/carrieres.html" class="hover:text-white transition-colors">Carrières</a></li>
+            <li><a href="https://www.opqibi.com/fiche/2298" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Qualification OPQIBI ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 4 — Contact -->
+        <div>
+          <h3 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Travailler avec nous</h3>
+          <p class="text-sm text-slate-400 mb-4">Un projet à étudier ? Un besoin spécifique ? Parlons-en.</p>
+          <a href="pages/contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 bg-egreen text-white text-sm font-semibold rounded-xl hover:bg-egreen-600 transition-colors">
+            Nous contacter
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer bas -->
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>© 2025 Effilios — SIREN 501596555. Tous droits réservés.</div>
+        <div class="flex gap-4">
+          <a href="pages/mentions-legales.html" class="hover:text-white transition-colors">Mentions légales</a>
+          <a href="pages/mentions-legales.html#confidentialite" class="hover:text-white transition-colors">Vie privée</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════ JS ═══════════════════════════════ -->
+  <script>
+    // Menu mobile burger
+    const burgerBtn = document.getElementById('burger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let menuOpen = false;
+
+    burgerBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      if (menuOpen) {
+        mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
+        mobileMenu.style.opacity = '1';
+        burgerBtn.setAttribute('aria-expanded', 'true');
+        burgerBtn.innerHTML = '<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>';
+      } else {
+        mobileMenu.style.maxHeight = '0';
+        mobileMenu.style.opacity = '0';
+        burgerBtn.setAttribute('aria-expanded', 'false');
+        burgerBtn.innerHTML = '<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>';
+      }
+    });
+
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        header.classList.add('shadow-md');
+      } else {
+        header.classList.remove('shadow-md');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Configuration locale Claude Code (ECC)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (si build Tailwind futur)
+node_modules/
