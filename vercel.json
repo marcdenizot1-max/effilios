@@ -1,0 +1,5 @@
+{
+  "outputDirectory": "site",
+  "trailingSlash": false,
+  "cleanUrls": true
+}
